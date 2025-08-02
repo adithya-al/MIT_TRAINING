@@ -1,0 +1,275 @@
+/* ========== Global Styles ========== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #E3F2FD; /* Light blue background */
+  color: #1A237E; /* Dark navy blue for text */
+}
+
+main {
+  padding: 1rem;
+}
+
+/* ========== Header and Footer ========== */
+header, footer {
+  background-color: #0D47A1;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ========== Navigation Bar ========== */
+nav {
+  background: #1565C0;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #BBDEFB;
+  text-decoration: underline;
+}
+
+/* ========== Image Section with Overlay ========== */
+.image-overlay {
+  position: relative;
+  width: 100%;
+  max-height: 450px;
+  overflow: hidden;
+}
+
+.image-overlay img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-overlay .overlay-text {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  right: 5%;
+  color: white;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  max-width: 90%;
+  line-height: 1.5;
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.image-overlay p {
+  margin-bottom: 1rem;
+}
+
+.image-overlay ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.image-overlay ul.features li,
+.image-overlay ul.benefits li {
+  list-style: none;
+  position: relative;
+  padding-left: 1.8rem;
+  margin-bottom: 0.6rem;
+}
+
+.image-overlay ul.features li::before {
+  content: "★";
+  color: #FFC107;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.2rem;
+}
+
+.image-overlay ul.benefits li::before {
+  content: "✔";
+  color: #4CAF50;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* ========== Course Section ========== */
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.course {
+  background: white;
+  width: 300px;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.course img {
+  width: 180px;       
+  height: 180px;      /* reduced height */
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;
+  margin: 0 auto;
+}
+
+.course-row {
+  display: flex;
+  gap: 5cm; /* Horizontal space between course cards */
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.course-card {
+  text-align: center;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.course-card img {
+  width: 230px;      /* reduced width */
+  height: 230px;     /* reduced height */
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+}
+
+.course-card h3 {
+  margin-top: 0.5rem;
+  color: #0D47A1;
+}
+
+.course h2 {
+  color: #0D47A1;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.course p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* ========== Media Column (Gallery) ========== */
+.media-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.media-column img,
+.media-column video {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/* ========== Forms (Register / Contact) ========== */
+/* ========== Forms (Register / Contact) ========== */
+form {
+  max-width: 500px;          /* slightly reduced width */
+  margin: auto;
+  background: #f9f9f9;
+  padding: 16px;             /* reduced padding */
+  border-radius: 8px;
+}
+
+label {
+  font-size: 13px;           /* smaller label text */
+  font-weight: 450;
+  margin-bottom: 2px;
+  display: block;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 6px;              /* compact input */
+  font-size: 13px;
+  margin-bottom: 8px;        /* reduced spacing between fields */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #2e3d49;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #1a2733;
+}
+.about-video {
+  text-align: center;
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  background-color: #f5faff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+.about-video h2 {
+  font-size: 2rem;
+  color: #2e3d49;
+  margin-bottom: 1rem;
+}
+
+.about-video p {
+  font-size: 1.05rem;
+  color: #333;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* Responsive Video Container */
+.video-container {
+  position: relative;
+  padding-bottom: 40%; /* 👈 reduced height */
+  height: 0;
+  overflow: hidden;
+  max-width: 400px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.video-container video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
